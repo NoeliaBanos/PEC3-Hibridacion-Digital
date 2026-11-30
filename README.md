@@ -1,8 +1,4 @@
-Actualizado
-
-# PEC3: Visionando el futuro con las gafas de Manovich
-
-### Recurso de aprendizaje de Cultura Digital
+PEC3: Visionando el futuro con las gafas de Manovich. Recurso de aprendizaje de Cultura Digital
 
 # Del píxel a la voz: la hibridación de medios a través del software
 
@@ -14,11 +10,7 @@ Actualizado
 
 **Universidad:** Universitat Oberta de Catalunya (UOC)
 
-
-![Cultura Digital](./img/portada-pec3.png)
-
-
-—
+![Imagen de portada que integra la estética visual de Octopath Traveler con un dispositivo Amazon Echo Dot](./img/alexa-y-octopath.png)
 
 ## Índice de contenidos
 
@@ -90,6 +82,7 @@ Material desarrollado bajo licencia Creative Commons CC BY-SA 4.0.
 [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/)
 
 Las imágenes y los materiales de terceros están sujetos a sus respectivas licencias y derechos de autor.
+
 
 
 
