@@ -7,11 +7,13 @@ Los recursos visuales tienen como finalidad complementar el análisis de los dos
 
 ## Registro de imágenes
 
+
 ### Imágenes generales
 
 | Archivo | Descripción | Autoría | Fuente | Licencia |
 |---|---|---|---|---|
-| Pendiente | Imagen de portada | Pendiente | Pendiente | Pendiente |
+| `portada.jpg` | Pantalla electrónica retro con tecnología vintage. Imagen de portada del ensayo. | XF Lotus (2026) | [Pexels](https://www.pexels.com/es-es/foto/pantalla-electronica-retro-con-tecnologia-vintage-35570784/) | [Licencia de Pexels](https://www.pexels.com/es-es/license/) |
+
 
 ### Caso 1: Octopath Traveler y la técnica HD-2D
 
